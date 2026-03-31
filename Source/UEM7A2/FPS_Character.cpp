@@ -118,6 +118,7 @@ void AFPS_Character::Landed(const FHitResult& Hit)
 
 	if (LandingShake)
 	{
+		UE_LOG(LogTemp, Warning, TEXT("Landed triggered"));
 		if (APlayerController* PC = Cast<APlayerController>(GetController()))
 		{
 			PC->ClientStartCameraShake(LandingShake);

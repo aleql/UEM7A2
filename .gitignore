@@ -1,39 +1,97 @@
+# =========================================================
+# Unreal Engine 5.7.4 + C++ + VSCode
+# =========================================================
+
+# ---------------------------------------------------------
 # Unreal generated folders
-Binaries/
-DerivedDataCache/
-Intermediate/
-Saved/
+# ---------------------------------------------------------
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+
+# Plugin generated folders
+/Plugins/**/Binaries/
+/Plugins/**/Intermediate/
+/Plugins/**/Saved/
+
+# Built data generated for maps
+*_BuiltData.uasset
+
+# ---------------------------------------------------------
+# Build outputs / packaged builds
+# ---------------------------------------------------------
+/Build/*/**
+!/Build/*/
+!/Build/**/*.ico
+!/Build/**/PakBlacklist*.txt
+
+/Windows/
+/WindowsNoEditor/
+/Builds/
+
+# ---------------------------------------------------------
+# IDE / editor local files
+# ---------------------------------------------------------
 .vs/
-.vscode/
-.claude/
-
-# Packaged builds
-Windows/
-WindowsNoEditor/
-Builds/
-
-# Visual Studio
 *.VC.db
+*.VC.opendb
 *.opensdf
 *.sdf
 *.suo
+*.user
+*.userprefs
+*.code-workspace
 
+# VSCode
+.vscode/*
 
-# Local Plugins (generados)
-**/Plugins/**/Intermediate/*
-**/Plugins/**/Binaries/*
-**/Plugins/**/Saved/*
+# ---------------------------------------------------------
+# Per-user Unreal settings
+# ---------------------------------------------------------
+/Config/DefaultEditorPerProjectUserSettings.ini
 
-# Temp / user settings
-Config/DefaultEditorPerProjectUserSettings.ini
+# Optional, solo si no quieres compartir settings locales del editor
+/Developers/
+/Collections/
 
-# Debug and packaged outputs
-*.pdb
-*.exe
-
-# Optional OS files
+# ---------------------------------------------------------
+# OS / temp
+# ---------------------------------------------------------
 .DS_Store
 Thumbs.db
 *.swp
 *.swo
+*.tmp
 
+# ---------------------------------------------------------
+# Logs / crash dumps
+# ---------------------------------------------------------
+*.log
+*.dmp
+
+# ---------------------------------------------------------
+# C++ build byproducts
+# ---------------------------------------------------------
+*.obj
+*.o
+*.lo
+*.slo
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.a
+*.so
+*.dylib
+*.dll
+
+# ---------------------------------------------------------
+# Generated project files
+# Se pueden regenerar desde Unreal
+# ---------------------------------------------------------
+*.xcodeproj
+*.xcworkspace
+*.sln
+.ignore
+nul
